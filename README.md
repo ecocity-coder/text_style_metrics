@@ -5,7 +5,7 @@
 Два исследования: Пушкин vs Лермонтов · география в прозе Шукшина
 Стек: Python, pymorphy3, NLTK, spaCy, razdel, TF-IDF, matplotlib
 
-![Сравнение признаков](figures/comparison.png)
+![Сравнение признаков](shukshin.png)
 
 ---
 
